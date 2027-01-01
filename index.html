@@ -15,14 +15,23 @@
   <body>
     <div class="calc-container">
       <div class="screen-container">
-        <input type="text" />
+        <input type="text" id="input-container" disabled />
+        <input type="text" id="ans-container" disabled />
       </div>
       <div class="btn-container">
-        <button>7</button><button>8</button><button>9</button
-        ><button>&div;</button><button>4</button><button>5</button
-        ><button>6</button><button>x</button><button>1</button><button>2</button
-        ><button>3</button><button>-</button><button>0</button><button>.</button
-        ><button>+</button><button>=</button> <button>Clear</button>
+        <button class="num-op">7</button><button class="num-op">8</button
+        ><button class="num-op">9</button
+        ><button class="num-op operator">&div;</button
+        ><button class="num-op">4</button><button class="num-op">5</button
+        ><button class="num-op">6</button
+        ><button class="num-op operator">x</button
+        ><button class="num-op">1</button><button class="num-op">2</button
+        ><button class="num-op">3</button
+        ><button class="num-op operator">-</button
+        ><button class="num-op">0</button
+        ><button class="num-op decimal">.</button
+        ><button class="num-op operator">+</button><button id="eval">=</button>
+        <button id="clear">Clear</button>
       </div>
     </div>
     <script src="script.js"></script>
